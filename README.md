@@ -3,6 +3,7 @@ Immersive VR gloves application with control of haptic latency to induce psyched
 
 ## Authors:
 - Nela Hlubučková ([hlubuckovan@gmail.com](mailto:hlubuckovan@gmail.com))
+- Marek Římal
 - Michal Sedlák ([m.sedlak.phd@gmail.com](mailto:m.sedlak.phd@gmail.com))
 - Iveta Fajnerová ([iveta.fajnerova@nudz.cz](mailto:iveta.fajnerova@nudz.cz))
 
