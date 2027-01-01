@@ -1,0 +1,632 @@
+fileFormatVersion: 2
+guid: 31623c09df7334a4a923fd5e5438c92a
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BasicShapeMaterial
+    second: {fileID: 2100000, guid: d049e01c971113b4aa5e142d34fcca2e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CloudySky1LDR_Mat
+    second: {fileID: 2100000, guid: 8ecc0474fcc197a458ee4fcadf025ddb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fbx Default Material
+    second: {fileID: 2100000, guid: 6f9cba592b597bb4ab99c30aa1d4d84e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MID_Pebbles_Inst_0
+    second: {fileID: 2100000, guid: 000a0596c7ae90b49a61a259297c9ae2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MID_wATER_Nick_Fake_inst_0
+    second: {fileID: 2100000, guid: 05de2d8bef4f0c14793e8481132e9d53, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Stone_Pagoda_Moss_02
+    second: {fileID: 2100000, guid: 1f50f9ed3a45f444d96ea7e22f50a29a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree
+    second: {fileID: 2100000, guid: 0db9e4825e246ee44b6dc7683f595f39, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst
+    second: {fileID: 2100000, guid: 411f10f8968258c40af8c00fad60764f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst
+    second: {fileID: 2100000, guid: 2a4c5f4a5ffff10488e017484a5b953e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst_Inst
+    second: {fileID: 2100000, guid: 964e38a322c440a40ac0e3bcd0a82e13, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst_Inst_1
+    second: {fileID: 2100000, guid: 0f87a33c1b8d5f842ae1bd3838944874, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst_Inst_Inst
+    second: {fileID: 2100000, guid: f1a3d521189db4140ab099e461ffe8fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst_Inst_Inst2
+    second: {fileID: 2100000, guid: 338a3e9763a6e2f4e85e1b60865711dd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst_Inst_Inst2_Opq
+    second: {fileID: 2100000, guid: 6f530a78562638045bb34cad53023b01, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst_Inst_Inst_1
+    second: {fileID: 2100000, guid: 436280969af147e488b1df2d16c8955f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst_Inst_Inst_Inst
+    second: {fileID: 2100000, guid: 12323af01b636034596a1635fabc460c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst_Inst_Inst_Inst_Opq
+    second: {fileID: 2100000, guid: 78a317a968deaf848ad13f486b6a887f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst_Inst_Inst_Opq
+    second: {fileID: 2100000, guid: 00d6cda803746784b92b610aae1c572e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Inst_Opq
+    second: {fileID: 2100000, guid: 76b6080fe75890d4688af1dd2a62a77a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BGBillBoardtree_Inst_Opq
+    second: {fileID: 2100000, guid: 64705e08eb8a3714c8557cea4583803f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_1_Inst
+    second: {fileID: 2100000, guid: a487e8aabf076484e9a1a64af25963ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_1_NW_NoAnim_Inst
+    second: {fileID: 2100000, guid: 4b62e0eb3f44c1c4a860f8334921dd16, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_1_NW_NoAnim_Opq_Inst
+    second: {fileID: 2100000, guid: 89f3e1a669d48874dbce862a87b08bab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_1_NoAnim_Inst
+    second: {fileID: 2100000, guid: 958e612215dd08c46852414427da0043, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_1_NoAnim_Opq_Inst
+    second: {fileID: 2100000, guid: 8a3545ab4118e7f4480f94484417096b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_1_Opaque_Inst
+    second: {fileID: 2100000, guid: fa1f0b73806774e429892fe30a6982f2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_1_SE_Inst
+    second: {fileID: 2100000, guid: 04e7115f7c9eb08409cb76f11e82185e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_1_SE_Opq_Inst
+    second: {fileID: 2100000, guid: 5be8d1de66c295840b5a5388c49f6034, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_2_NoAnim_Inst
+    second: {fileID: 2100000, guid: 4d32ce245d85e404e95b4416093a43f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_2_NoAnim_OpQ_Inst
+    second: {fileID: 2100000, guid: 991e6c936a0b6f6459e0298157fac7f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_2_SE_Opq_Inst
+    second: {fileID: 2100000, guid: 38eeab064157af0449ab6fd51ffba544, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_2_S_Inst
+    second: {fileID: 2100000, guid: 3871b0b638a42574a813cd308939054b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_2_S_Opq_Inst
+    second: {fileID: 2100000, guid: 00a2ce2f1e31d9f45be7d1124248b6b8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_2_Se_Inst
+    second: {fileID: 2100000, guid: 74c3a82b6be173842b2ffc38af0ed376, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_3_Inst
+    second: {fileID: 2100000, guid: 7d077ad00b200884cb0c273444e8cbce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_3_Opaque_Inst
+    second: {fileID: 2100000, guid: 4d4d69f08731bdc40a01b71add451a28, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_3_SE_Inst
+    second: {fileID: 2100000, guid: f414c723fbe34ec49a9c74ba1dabff17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_3_SE_NoAnim_Inst
+    second: {fileID: 2100000, guid: 82619b8b16af30f438d867646f51377c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_3_SE_NoAnim_OpqInst
+    second: {fileID: 2100000, guid: 20efc237cd0d70144a8dbaee3e46dcb7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_3_SE_Opq_Inst
+    second: {fileID: 2100000, guid: 2077b8b10d2d5974cb552040d96a8a85, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_3_S_Inst
+    second: {fileID: 2100000, guid: a7aae135ea7c12a43b8aa2e21e345699, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_3_S_Opq_Inst
+    second: {fileID: 2100000, guid: ead83a6df37a5a648b8e85aec3957687, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_4_NE_Inst
+    second: {fileID: 2100000, guid: b191fee5ee245a14796b67fb9fb7d2a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_4_NE_Opq_Inst
+    second: {fileID: 2100000, guid: 14e3367d948f37a4abeb01cdd7a5fd96, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_4_SE_Inst
+    second: {fileID: 2100000, guid: f884f944a89a48140a803361631a250a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_4_SE_Opq_Inst
+    second: {fileID: 2100000, guid: dd277c2388128e345895d32893bc5296, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_4_SW_Inst
+    second: {fileID: 2100000, guid: 7275558d8a3f88543b728b5df5742b2f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_4_SW_Opq_Inst
+    second: {fileID: 2100000, guid: 0f7e98a265f90b4499726396bc7da9d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_5_Inst
+    second: {fileID: 2100000, guid: 2cca429417c4158459a5a2fa3ef19a92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_5_NW_Inst
+    second: {fileID: 2100000, guid: a85eff0b8b2fc0944a2361aa8c6468f6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_5_NW_Opq_Inst
+    second: {fileID: 2100000, guid: fa44dbb806bef6145befccbaea853c7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_5_Opaque_Inst
+    second: {fileID: 2100000, guid: cdd9daa8fc0eda645aac0a5bde92f132, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_5_SW_Inst
+    second: {fileID: 2100000, guid: 11811ca70cd0fcb4a9d8804daf394124, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_5_SW_Opq_Inst
+    second: {fileID: 2100000, guid: 129945a28548e5c46afbf70e554b650f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_5_S_Inst
+    second: {fileID: 2100000, guid: 1cc7fec1f4ca2004ca676c26d694c83b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_5_S_Opq_Inst
+    second: {fileID: 2100000, guid: 87d9408f6ec17d844a3b3bf4197a8bd8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_6_Inst
+    second: {fileID: 2100000, guid: 29ace86304bd0c64fae3b5e7eb51f273, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_6_NW_Inst
+    second: {fileID: 2100000, guid: 535d54080c0c3c9409b2a8587fbcab01, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_6_NW_OPQ_Inst
+    second: {fileID: 2100000, guid: ae8d34021846a05459d566e38ff8066a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_6_Opaque_Inst
+    second: {fileID: 2100000, guid: b8fd9a1096593f04694c42b4c50ae3e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_6_SE_Inst
+    second: {fileID: 2100000, guid: cedfe29ea9c8bee41bb400b116711eea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_6_SE_Opq_Inst
+    second: {fileID: 2100000, guid: 0cb4a1114c62bf044b19afcefb0c8ce8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_6_S_Inst
+    second: {fileID: 2100000, guid: fc9a3d79e4d20e346907866ad0c19c3a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BackGroundRock_6_S_Opq_Inst
+    second: {fileID: 2100000, guid: 65b7916026e1f874fae5f5a7a4eab3b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bamboo
+    second: {fileID: 2100000, guid: f04a93dc5f112fd499dbed2aeb78d769, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bark_01_Inst
+    second: {fileID: 2100000, guid: 99f597049b3d2834ebb27729395296e5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bench_Inst
+    second: {fileID: 2100000, guid: b5e41a6c5e392f04f8af58b1cc079562, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BillBoardBGTree_Inst_Inst4
+    second: {fileID: 2100000, guid: bc904dcc1a3dd2041a9ff4cbd972aeff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bush_Inst
+    second: {fileID: 2100000, guid: 4b0ecb3e34f266445a11c8b094dc918f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Butterfly_OnGround_Inst
+    second: {fileID: 2100000, guid: a929b168e3109c243a2d93078746f5ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Concrete_Inst_Inst
+    second: {fileID: 2100000, guid: 1da4c89147af5994aa44ac555c766743, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Concrete_Tiles_Inst
+    second: {fileID: 2100000, guid: 0075ce5374a83824580207a18161fee4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GardenLamp_Inst
+    second: {fileID: 2100000, guid: 08fecfbd2f325174ca98626bb14dac3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GrassPlanes_Unlit_Inst
+    second: {fileID: 2100000, guid: 835d26f9b69c72e41a7053bb983708d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Grass_Inst
+    second: {fileID: 2100000, guid: b4dda216087903144ac4589655973eb2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HedgeWall_Inst
+    second: {fileID: 2100000, guid: 259b96223c5fd7d4f8e37869cd3db291, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HedgeWall_Inst2
+    second: {fileID: 2100000, guid: 1550629ea9123cd45b77b493c7ff86c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Lotus_Flower_Inst
+    second: {fileID: 2100000, guid: cd31373b4f68ea04e9be19a5341fe76f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MarblePlates_Inst
+    second: {fileID: 2100000, guid: 62005d18a49c3d8499f8bcb7fbac9d02, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Petals_Pool_Surface_Inst
+    second: {fileID: 2100000, guid: 39c7606152c1b8e4eabc869cca2299ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Petals_Pool_Surface_Inst2
+    second: {fileID: 2100000, guid: 8e7cec2e527e73541a21001424c4ceff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Petals_Pool_Surface_No_WPO_Inst
+    second: {fileID: 2100000, guid: 256c57dd9db6e4942b745d42ddffccd3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Petals_Pool_Surface_No_WPO_Inst2
+    second: {fileID: 2100000, guid: ff0e119f5ed695f4db44e17ec4185e44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Petals_Pool_Surface_No_WPO_Inst22
+    second: {fileID: 2100000, guid: a511d2546f633db43a6dd354f67c473e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Petals_Pool_Surface_No_WPO_Inst3
+    second: {fileID: 2100000, guid: 3434e7631029b7f479fa7a9707dea726, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Planter_Inst
+    second: {fileID: 2100000, guid: ff30b4577cb14e74c83864824870a8f6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PondSmall_Inst
+    second: {fileID: 2100000, guid: 96a648bc535f4044a8fbf317ccf5b7f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Pond_Inst
+    second: {fileID: 2100000, guid: 565ed7df92578794f8bfb2a30b22d4f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RockPath_Inst
+    second: {fileID: 2100000, guid: fbf560d7e16d40f4e8de6373f462315e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Rock_Marble_Polished
+    second: {fileID: 2100000, guid: 7b064362b7dfc3543b5b29c829306257, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_SandPitIslandCorner_Inst
+    second: {fileID: 2100000, guid: 913d49f1c897b0b43af21c162dd74831, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_SandPitIsland_Inst
+    second: {fileID: 2100000, guid: ebfd6aaad7535644da9f70dea362c402, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_SplineBranches_Cherry_01
+    second: {fileID: 2100000, guid: 97a7a4cae3bc53e46b62ca3c4f17d0bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_SplineBranches_Cherry_02_Inst
+    second: {fileID: 2100000, guid: 34573a6055ce5224a9d8baad92c1bcd5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_SplineBranches_Cherry_03_Inst2
+    second: {fileID: 2100000, guid: 65be488b3b96b2e49990fcec24fef47e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_SplineBranches_Cherry_04_Inst
+    second: {fileID: 2100000, guid: 8b1ed83f5ef8d024e93bc417f6ef32f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Stone_Statue_Moss_01
+    second: {fileID: 2100000, guid: e38702e98fa46ba4fb1237d92e4b2e0a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VistaCloud_Trans_Inst
+    second: {fileID: 2100000, guid: 73a3910aad60e68478da72c3fb1ed8a3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VistaCloud_Trans_Inst2
+    second: {fileID: 2100000, guid: b6311a5b638ac6b468ac167e01f3b610, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VistaWaterFall_Inst
+    second: {fileID: 2100000, guid: 085fa7becf8469e429600cc9169ff8f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_WaterBowl_Inst
+    second: {fileID: 2100000, guid: 0f99f3ca2bb49ab4792236d0ad23671d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Wood_Floor
+    second: {fileID: 2100000, guid: 1aafbcb190bd6714e8a23cfb0fde19b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Wood_Floor_Inst
+    second: {fileID: 2100000, guid: 60b82ace9fa90d14a9badfa07b1eda72, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Wood_Floor_Inst_2
+    second: {fileID: 2100000, guid: 75ae654f32350a34b9e04dc37031db1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Wood_Walnut_Inst
+    second: {fileID: 2100000, guid: e9e6ab507f48408449c4f07005f0b16d, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
