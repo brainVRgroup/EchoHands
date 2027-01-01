@@ -13,5 +13,4 @@ Immersive VR gloves application with control of haptic latency to induce psyched
 This repository contains:
 
 - the application Unity project;
-- build of the "EchoHands_1.17" version of the application;
 - document "EchoHands 1.17 – Documentation.pdf".
